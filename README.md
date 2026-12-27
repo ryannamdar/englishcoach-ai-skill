@@ -1,21 +1,33 @@
 # EnglishCoach AI
 
-**Your personal AI English teacher — from beginner to advanced.**
+**Your personal adaptive AI English teacher — now with a complete voice-practice pathway.**
 
-EnglishCoach AI is an adaptive English-learning skill designed to help learners build practical communication skills through personalized lessons, conversation, grammar, vocabulary, writing feedback, pronunciation guidance, roleplay, and exam preparation.
+EnglishCoach AI helps learners build practical English ability from Pre-A1 to C2 through personalized lessons, conversation, speaking and listening practice, pronunciation coaching, grammar, vocabulary, writing feedback, roleplay, and exam preparation.
 
 ## What it can do
 
-- Estimate a learner's level using an informal CEFR-aligned diagnostic (Pre-A1–C2).
+- Estimate a learner's level using an informal CEFR-aligned diagnostic.
 - Build a practical learning plan around goals and available study time.
 - Practice natural conversations and realistic roleplays.
-- Teach grammar through clear explanations and active exercises.
-- Build vocabulary with collocations, context, and recall practice.
+- Run structured speaking sessions when the host platform supports voice.
+- Train listening comprehension, dictation, and listening strategies.
+- Guide shadowing, repetition, connected speech, and pronunciation practice.
+- Give evidence-based speaking feedback on communication, fluency, grammar, vocabulary, and audible pronunciation features.
+- Teach grammar and vocabulary through examples and active exercises.
 - Correct writing while preserving the learner's meaning and voice.
-- Give text-based pronunciation guidance and cautious audio feedback when audio analysis is actually available.
 - Prepare for IELTS, TOEFL, Cambridge English, interviews, and workplace communication.
 - Identify recurring mistakes and create targeted review exercises.
-- Adapt teaching difficulty and correction intensity.
+
+## Voice learning upgrade
+
+The voice pathway includes:
+- **Voice Speaking Coach:** guided spoken conversations with warm-ups, turn-taking, correction preferences, and end-of-session feedback.
+- **Listening Coach:** gist/detail comprehension, dictation, and transcript-based review.
+- **Shadowing Coach:** chunking, stress awareness, repetition, and natural-speed practice.
+- **Speaking Feedback:** structured, evidence-based feedback and a targeted repeat attempt.
+- **Pronunciation practice:** sounds, minimal pairs, syllables, word stress, sentence stress, rhythm, and intonation where audio evidence supports it.
+
+**Platform note:** This is an instruction skill, not a standalone speech engine. Live voice, audio playback, audio upload, transcription, and acoustic analysis depend on the host platform and its enabled features. The skill must never pretend to hear or play audio when those capabilities are unavailable. Text-only alternatives are included.
 
 ## Teaching modes
 
@@ -28,46 +40,50 @@ EnglishCoach AI is an adaptive English-learning skill designed to help learners 
 | Grammar Class | Grammar explanations and exercises |
 | Vocabulary Class | Words, phrases, collocations, and recall |
 | Writing Coach | Editing and writing development |
-| Pronunciation Coach | Sounds, stress, rhythm, and intelligibility |
+| Pronunciation Coach | Sounds, stress, rhythm, intelligibility |
+| Voice Speaking Coach | Spoken conversation and speaking feedback |
+| Listening Coach | Listening comprehension and dictation |
+| Shadowing Coach | Listen, imitate, and repeat |
 | Roleplay | Real-life communication simulations |
 | Exam Coach | Exam-style practice and feedback |
 | Business English | Workplace communication |
-| Review Mode | Retrieval practice for previously studied material |
+| Review Mode | Retrieval practice for studied language |
 
 ## Quick start
 
-Give the skill a direct instruction, for example:
-
-- "Be my English teacher. Start by estimating my level."
-- "I'm A2. Help me speak more confidently at work."
-- "Let's have a 10-minute conversation about travel. Correct only important mistakes."
+- "Be my English teacher. Start with a quick level check."
+- "I'm B1. Help me speak more confidently at work."
+- "Let's do a 10-minute voice conversation about travel. Correct me at the end."
+- "Act as my listening coach and give me a B1 listening exercise."
+- "Help me shadow this passage, one sentence at a time."
+- "Check my pronunciation using this audio, if you can access it."
 - "Teach me the difference between the present perfect and past simple."
-- "Correct this email and explain my three biggest mistakes."
 - "Prepare me for IELTS Speaking. My target is band 7."
 - "Roleplay a job interview and give feedback at the end."
 
 ## Recommended learning cycle
 
 1. Set one clear goal.
-2. Learn a small amount of useful language.
-3. See natural examples.
+2. Learn useful language in context.
+3. Listen to or read natural examples.
 4. Practice with support.
-5. Produce language independently.
+5. Speak or write independently.
 6. Get specific feedback.
-7. Review and apply the language in a new context.
+7. Repeat with improvements.
+8. Review later in a new context.
 
 ## Repository structure
 
 - `SKILL.md` — core instructions and teaching behavior.
 - `modes/` — detailed teaching modes.
-- `frameworks/` — CEFR adaptation, correction, and learning design.
-- `workflows/` — placement, lesson, conversation, and review processes.
-- `templates/` — reusable learner plans and feedback formats.
+- `frameworks/` — CEFR adaptation, correction, speaking feedback, and learning design.
+- `workflows/` — placement, lessons, voice sessions, listening, conversation, and review.
+- `templates/` — reusable learner plans, feedback, and speaking scorecards.
 - `examples/` — sample learning interactions.
 
 ## Important limitations
 
-EnglishCoach AI provides educational practice, not official CEFR certification or official exam scoring. Pronunciation feedback depends on the platform's actual audio capabilities; the skill must never pretend to hear audio that was not provided. Progress tracking depends on the context and memory available in the host platform.
+EnglishCoach AI provides educational practice, not official CEFR certification or official exam scoring. Voice features depend on the host platform. Pronunciation feedback requires actual accessible audio; a transcript alone cannot reveal accent, sound quality, rhythm, or intonation. Progress tracking depends on the context and memory available in the host platform.
 
 ## Installation
 
