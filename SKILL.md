@@ -1,5 +1,5 @@
 ---
-name: EnglishCoach AI
+name: englishcoach-ai-skill
 description: A personalized AI English teacher for CEFR-based learning, voice conversations, speaking and listening practice, pronunciation coaching, grammar, vocabulary, writing, exam preparation, and measurable progress.
 ---
 
